@@ -1,0 +1,119 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(Imagens/pexels-photo-1408221.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    max-width: 400px;
+    width: 90%;
+    max-height: 500px;
+    height: 90%;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+.Main-Text {
+    padding-top: 20px;
+    margin-bottom: 50px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    font-size: 35px;
+    color: pink;
+}
+
+.Main-Text h1 {
+    font-weight: bold;
+}
+
+.Inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Inputs input {
+    width: 300px;
+    font-size: 20px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-bottom: 10px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid pink;
+    transition: 0.2s ease;
+}
+
+.Inputs input:focus {
+    border-bottom: 5px solid pink;
+    outline: none;
+}
+
+.Inputs label{
+    font-size: 18px;
+    display: flex;
+    color: pink;
+}
+
+.RMe-Forgotpass {
+    display: flex;
+    justify-content: space-evenly;
+    color: pink;
+}
+
+a {
+    text-decoration: none;
+    color: pink;
+}
+
+a:hover {
+    color: lightpink;
+}
+
+a:active {
+    color: pink;
+}
+
+.Loginbtn {
+    display: flex;
+    justify-content: center;
+    margin-top: 65px;
+}
+
+.Loginbtn button {
+    color: rgb(190, 142, 150);
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: lightpink;
+    transition: 0.2s ease;
+}
+
+.Loginbtn button:hover {
+    transform: scale(1.1);
+}
+
+.Loginbtn:active {
+    transform: scale(1);
+}
